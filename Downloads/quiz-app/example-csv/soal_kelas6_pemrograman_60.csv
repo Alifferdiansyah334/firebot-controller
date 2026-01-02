@@ -1,0 +1,61 @@
+id,kategori,pertanyaan,pilihan_a,pilihan_b,pilihan_c,jawaban
+1,Variabel,Apa itu variabel dalam pemrograman?,Kotak untuk menyimpan data,Tombol untuk menyalakan komputer,Gambar di layar,A
+2,Variabel,Contoh nama variabel yang benar adalah...,2nilai,nilai_siswa,nilai-siswa!,B
+3,Variabel,"Jika x = 5, maka nilai x adalah...",5,x,Tidak bisa diketahui,A
+4,Variabel,Kegiatan memberi nilai ke variabel disebut...,Menyimpan (assignment),Menghapus,Menggambar,A
+5,Variabel,Mengapa kita memakai variabel?,Agar data bisa dipakai lagi,Agar komputer jadi lebih berat,Agar layar menjadi lebih terang,A
+6,Variabel,"Jika nama variabel adalah 'umur', data yang cocok disimpan biasanya...",Angka umur,Warna favorit,Gambar,A
+7,Variabel,Simbol yang sering dipakai untuk memberi nilai variabel adalah...,=,==,&&,A
+8,Variabel,"Jika y = 10 lalu y diganti jadi 7, nilai y sekarang...",10,7,17,B
+9,Variabel,Variabel bisa berubah-ubah nilainya. Pernyataan ini...,Benar,Salah,Kadang tidak ada,A
+10,Variabel,Contoh variabel untuk menyimpan nama adalah...,nama,12nama,nama?,A
+11,Tipe Data,Tipe data yang cocok untuk menyimpan angka 25 adalah...,Angka (number),Teks (text),Benar/Salah (boolean),A
+12,Tipe Data,Tipe data yang cocok untuk menyimpan kata 'Jakarta' adalah...,Angka,Teks,Benar/Salah,B
+13,Tipe Data,Tipe data boolean biasanya berisi...,Benar atau Salah,Kalimat panjang,Gambar,A
+14,Tipe Data,Angka desimal seperti 3.5 biasanya disimpan sebagai...,Angka desimal (float),Teks,Boolean,A
+15,Tipe Data,Data 'A' (huruf) paling dekat termasuk...,Teks/karakter,Angka,Boolean,A
+16,Tipe Data,Yang termasuk data teks adalah...,'halo',99,true,A
+17,Tipe Data,Yang termasuk data angka adalah...,'12',12,'dua belas',B
+18,Tipe Data,Yang termasuk data boolean adalah...,false,'false',0.5,A
+19,Tipe Data,Contoh data desimal adalah...,7,7.25,'7.25',B
+20,Tipe Data,"Jika kita ingin menyimpan nilai 'lulus' atau 'tidak', tipe data yang cocok adalah...",Boolean,Teks,Gambar,A
+21,If-Else,If-Else dipakai untuk...,Memilih keputusan berdasarkan kondisi,Menggambar garis,Menyalakan wifi,A
+22,If-Else,Contoh kondisi yang benar adalah...,nilai > 80,nilai + 80,nilai =+ 80,A
+23,If-Else,"Jika nilai 90 dan aturan: jika nilai >= 75 maka 'Lulus', maka hasilnya...",Lulus,Tidak lulus,Error,A
+24,If-Else,Bagian 'else' dijalankan ketika...,Kondisi if salah,Kondisi if benar,Selalu dijalankan,A
+25,If-Else,"Jika suhu 28 dan aturan: jika suhu > 30 'Panas' else 'Normal', maka hasilnya...",Panas,Normal,Tidak tahu,B
+26,If-Else,Kondisi if harus menghasilkan...,Benar/Salah,Angka besar,Gambar,A
+27,If-Else,"Jika lampu = ON, maka kondisi 'lampu == ON' bernilai...",Benar,Salah,Tidak bisa,A
+28,If-Else,"Jika umur 10, aturan: if umur < 12 maka 'Anak' else 'Remaja', hasilnya...",Anak,Remaja,Dewasa,A
+29,If-Else,If-else-if dipakai ketika...,Pilihan kondisinya lebih dari 2,Hanya ada 1 pilihan,Tidak ada kondisi,A
+30,If-Else,Apa yang harus ada di dalam if?,Kondisi,Gambar,Musik,A
+31,Operator Logika,Operator AND berarti...,Semua kondisi harus benar,Cukup salah satu benar,Membalik benar/salah,A
+32,Operator Logika,Operator OR berarti...,Semua kondisi harus benar,Cukup salah satu benar,Membalik benar/salah,B
+33,Operator Logika,Operator NOT (!) fungsinya...,"Membalik benar jadi salah, salah jadi benar",Menjumlahkan angka,Membuat teks jadi besar,A
+34,Operator Logika,Jika (Benar AND Salah) hasilnya...,Benar,Salah,Tidak bisa,B
+35,Operator Logika,Jika (Benar OR Salah) hasilnya...,Benar,Salah,Tidak bisa,A
+36,Operator Logika,Jika NOT(Benar) hasilnya...,Benar,Salah,0,B
+37,Operator Logika,Simbol untuk AND pada banyak bahasa pemrograman adalah...,&&,||,!,A
+38,Operator Logika,Simbol untuk OR pada banyak bahasa pemrograman adalah...,&&,||,==,B
+39,Operator Logika,Simbol untuk NOT pada banyak bahasa pemrograman adalah...,!,&&,=,A
+40,Operator Logika,"Jika (A benar) dan (B benar), maka (A AND B) ...",Benar,Salah,Kadang-kadang,A
+41,Campuran,Variabel 'nama' biasanya bertipe...,Angka,Teks,Boolean,B
+42,Campuran,Variabel 'isLampuNyala' paling cocok bertipe...,Boolean,Teks,Desimal,A
+43,Campuran,"Jika a = 3 dan b = 4, a + b = ...",7,12,34,A
+44,Campuran,"Jika nilai = 70, aturan: jika nilai >= 75 Lulus else Tidak, hasilnya...",Lulus,Tidak lulus,Benar,B
+45,Campuran,Kondisi: (nilai >= 75) AND (hadir == true). Artinya...,Harus lulus dan harus hadir,Cukup salah satu saja,Tidak ada aturan,A
+46,Campuran,"Jika hadir = false, maka NOT(hadir) adalah...",true,false,0,A
+47,Campuran,Yang benar untuk mengecek sama dengan adalah...,=,==,:=,B
+48,Campuran,"Jika x = 10, kondisi x < 5 bernilai...",Benar,Salah,10,B
+49,Campuran,Jika (Benar OR Benar) maka hasilnya...,Benar,Salah,Tidak bisa,A
+50,Campuran,Jika (Salah OR Salah) maka hasilnya...,Benar,Salah,Tidak bisa,B
+51,Campuran,Jika (Salah AND Benar) maka hasilnya...,Benar,Salah,Tidak bisa,B
+52,Campuran,Variabel untuk menyimpan nilai 9.5 sebaiknya...,Angka desimal (float),Boolean,Teks,A
+53,Campuran,"Jika umur = 11, kondisi umur >= 12 bernilai...",Benar,Salah,11,B
+54,Campuran,"Aturan: jika hujan == true maka bawa payung. Jika hujan = true, maka...",Bawa payung,Tidak bawa payung,Tidur,A
+55,Campuran,"Aturan: jika baterai < 20 'LOW', else 'OK'. Baterai 15 berarti...",LOW,OK,FULL,A
+56,Campuran,Pilih yang termasuk operator logika:,&&,+,>>,A
+57,Campuran,Pilih yang termasuk tipe data:,float,blink,setup,A
+58,Campuran,"Jika warna = 'merah', maka warna adalah data...",Angka,Teks,Boolean,B
+59,Campuran,Kondisi: (pintuTerkunci == true) OR (alarmOn == true). Artinya...,Salah satu saja aktif sudah cukup,Keduanya harus aktif,Tidak boleh ada yang aktif,A
+60,Campuran,"Aturan: jika nilai >= 90 'A', else 'B'. Nilai 95 berarti...",A,B,C,A
